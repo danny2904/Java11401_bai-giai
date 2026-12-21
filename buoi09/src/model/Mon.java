@@ -3,32 +3,28 @@ package model;
 import java.text.DecimalFormat;
 
 /**
- * Buổi 7 — Bài tập 5: lớp Mon đóng gói của ứng dụng quản lý món ăn.
+ * Buổi 7 — lớp trừu tượng Mon của ứng dụng quản lý món ăn (đúng hướng buổi 5).
  *
- * Bảy thuộc tính private: ma, ten, loai, size (String); giaGoc (double);
- * conBan (boolean); giamGia (int — phần trăm, 0..50).
- * Mỗi setter kiểm tra ràng buộc: dữ liệu sai thì in thông báo và GIỮ giá trị cũ
- * (cùng cách chọn ở buổi 3, câu C2 — đơn giản, chương trình không sập).
- * Constructor đủ tham số gọi setter ngay nên dữ liệu sai bị chặn từ đầu.
+ * Bốn thuộc tính private: ma, ten (String); giaGoc (double); conBan (boolean).
+ * Getter cho từng thuộc tính; setter kiểm tra ràng buộc: dữ liệu sai thì in thông báo
+ * và GIỮ giá trị cũ (cùng cách chọn ở buổi 3). Constructor gọi setter ngay.
+ * tinhGia() là phương thức trừu tượng: DoAn trả giá gốc, DoUong nhân hệ số size.
  */
-public class Mon {
+public abstract class Mon {
 
     /** Định dạng tiền dùng chung khi in giá: 45000 -> 45,000. */
     public static final DecimalFormat TIEN = new DecimalFormat("#,###");
 
     private String ma;
     private String ten;
-    private String loai;      // "Do an" hoac "Do uong"
-    private String size;      // "S", "M", "L"
     private double giaGoc;
     private boolean conBan;
-    private int giamGia;      // % giam rieng cua mon, 0..50
 
     public Mon() {
         // TODO: hoàn thiện
     }
 
-    public Mon(String ma, String ten, String loai, String size, double giaGoc) {
+    public Mon(String ma, String ten, double giaGoc) {
         // TODO: hoàn thiện
     }
 
@@ -38,16 +34,6 @@ public class Mon {
     }
 
     public String getTen() {
-        // TODO: hoàn thiện
-        return "";
-    }
-
-    public String getLoai() {
-        // TODO: hoàn thiện
-        return "";
-    }
-
-    public String getSize() {
         // TODO: hoàn thiện
         return "";
     }
@@ -62,11 +48,6 @@ public class Mon {
         return false;
     }
 
-    public int getGiamGia() {
-        // TODO: hoàn thiện
-        return 0;
-    }
-
     /** Mã món không được rỗng. */
     public void setMa(String ma) {
         // TODO: hoàn thiện
@@ -74,16 +55,6 @@ public class Mon {
 
     /** Tên món không được rỗng. */
     public void setTen(String ten) {
-        // TODO: hoàn thiện
-    }
-
-    /** Loại chỉ nhận "Do an" hoặc "Do uong". */
-    public void setLoai(String loai) {
-        // TODO: hoàn thiện
-    }
-
-    /** Size chỉ nhận S, M hoặc L. */
-    public void setSize(String size) {
         // TODO: hoàn thiện
     }
 
@@ -96,29 +67,17 @@ public class Mon {
         // TODO: hoàn thiện
     }
 
-    /** Giảm giá riêng của món: 0..50 (%). */
-    public void setGiamGia(int giamGia) {
-        // TODO: hoàn thiện
-    }
+    /** Giá bán của một món — mỗi lớp con tự tính. */
+    public abstract double tinhGia();
 
-    /**
-     * Giá bán của một món: giá gốc nhân hệ số size nếu là đồ uống
-     * (S x1,0 · M x1,2 · L x1,5), rồi trừ phần giảm giá riêng của món.
-     * Đồ ăn giữ đúng giá gốc.
-     */
-    public double tinhGia() {
-        // TODO: hoàn thiện
-        return 0;
-    }
-
-    /** Một dòng món cho areaThucDon và lblTrangThai. */
+    /** Một dòng món cho areaThucDon. */
     @Override
     public String toString() {
         // TODO: hoàn thiện
         return "";
     }
 
-    /** Hai món trùng nhau khi cùng mã — dùng để chặn mã trùng và tra HashMap. */
+    /** Hai món trùng nhau khi cùng mã. */
     @Override
     public boolean equals(Object o) {
         // TODO: hoàn thiện

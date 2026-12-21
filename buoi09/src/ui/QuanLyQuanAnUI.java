@@ -5,6 +5,8 @@ import model.DongMon;
 import model.KhachHang;
 import model.KhachThuong;
 import model.KhachVIP;
+import model.DoAn;
+import model.DoUong;
 import model.Mon;
 import model.PhieuGoiMon;
 
@@ -184,6 +186,18 @@ public class QuanLyQuanAnUI extends JFrame {
      */
     private void xuLyChonCay() {
         // TODO: hoàn thiện
+    }
+
+    /** Nhóm của món lấy theo lớp thực (đa hình): Do uong hay Do an. */
+    private static String nhomCua(Mon m) {
+        // TODO: hoàn thiện
+        return "";
+    }
+
+    /** Size chỉ có ở DoUong; DoAn trả "-". */
+    private static String sizeCua(Mon m) {
+        // TODO: hoàn thiện
+        return "";
     }
 
     // ------------------------------------------------------------------ Bài tập 3: hai bảng

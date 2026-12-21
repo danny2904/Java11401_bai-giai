@@ -1,5 +1,7 @@
 package ui;
 
+import model.DoAn;
+import model.DoUong;
 import model.Mon;
 
 import javax.swing.*;
@@ -71,8 +73,8 @@ public class ThemMonUI extends JFrame {
     }
 
     /**
-     * Bài tập 5: đọc form, tạo Mon (constructor đủ tham số), đặt conBan và giamGia
-     * rồi append một dòng vào areaThucDon.
+     * Bài tập 5: đọc form, tạo đối tượng lớp con đúng loại (DoAn / DoUong — biến kiểu Mon),
+     * đặt conBan rồi append một dòng vào areaThucDon.
      * Giá trống hoặc không phải số -> "Gia phai la so"; dữ liệu sai -> "Du lieu khong hop le".
      */
     private void themMon() {
