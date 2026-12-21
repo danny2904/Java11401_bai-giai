@@ -1,5 +1,7 @@
 package ui;
 
+import model.DoAn;
+import model.DoUong;
 import model.Mon;
 
 import javax.swing.*;
@@ -14,7 +16,8 @@ import java.awt.*;
  * Bài tập 3: areaThucDon (setEditable(false)) trong JScrollPane; chkConBan;
  *            rdoDoAn/rdoDoUong gom trong buttonGroupDoAnDoUong; lblLoai, lblTrangThai.
  * Bài tập 4: cboSize, sliderGiam, lblSize, lblGiam.
- * Bài tập 5: themMon() tạo Mon, đặt conBan/giamGia rồi append một dòng vào areaThucDon.
+ * Bài tập 5: themMon() chọn lớp con (radio Đồ ăn/Đồ uống -> new DoAn / new DoUong), đặt conBan
+ *            rồi append một dòng vào areaThucDon; sliderGiam chỉ luyện ChangeListener.
  *
  * Chạy: javac --release 21 -d out src/model/*.java src/ui/*.java src/test/*.java
  *       java -cp out test.TestThemMonUI
@@ -71,8 +74,8 @@ public class ThemMonUI extends JFrame {
     }
 
     /**
-     * Bài tập 5: đọc form, tạo Mon (constructor đủ tham số), đặt conBan và giamGia
-     * rồi append một dòng vào areaThucDon.
+     * Bài tập 5: đọc form, tạo đối tượng lớp con đúng loại (DoAn / DoUong — biến kiểu Mon),
+     * đặt conBan rồi append một dòng vào areaThucDon.
      * Giá trống hoặc không phải số -> "Gia phai la so"; dữ liệu sai -> "Du lieu khong hop le".
      */
     private void themMon() {
