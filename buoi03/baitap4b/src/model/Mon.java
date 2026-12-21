@@ -15,8 +15,8 @@ public class Mon {
 
     public Mon(String ma, String ten, double gia) {
         this.ma = ma;
-        setTen(ten);
-        setGia(gia);
+        this.ten = ten;
+        this.gia = gia;   // Bai tap 2: goi setter de kiem tra
         this.conBan = true;
     }
 
