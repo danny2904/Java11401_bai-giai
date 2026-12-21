@@ -21,18 +21,18 @@ public abstract class Mon implements Comparable<Mon>, Serializable {
 
     private String ma;
     private String ten;
-    private double gia;
+    private double giaGoc;
     private boolean conBan;
 
     public Mon() {
         // TODO: hoàn thiện
     }
 
-    public Mon(String ma, String ten, double gia) {
+    public Mon(String ma, String ten, double giaGoc) {
         // TODO: hoàn thiện
     }
 
-    public Mon(String ma, String ten, double gia, boolean conBan) {
+    public Mon(String ma, String ten, double giaGoc, boolean conBan) {
         // TODO: hoàn thiện
     }
 
@@ -54,12 +54,12 @@ public abstract class Mon implements Comparable<Mon>, Serializable {
         // TODO: hoàn thiện
     }
 
-    public double getGia() {
+    public double getGiaGoc() {
         // TODO: hoàn thiện
         return 0;
     }
 
-    public void setGia(double gia) {
+    public void setGiaGoc(double giaGoc) {
         // TODO: hoàn thiện
     }
 

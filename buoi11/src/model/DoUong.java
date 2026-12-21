@@ -14,7 +14,7 @@ public class DoUong extends Mon {
         // TODO: hoàn thiện
     }
 
-    public DoUong(String ma, String ten, double gia, String size) {
+    public DoUong(String ma, String ten, double giaGoc, String size) {
         // TODO: hoàn thiện
     }
 

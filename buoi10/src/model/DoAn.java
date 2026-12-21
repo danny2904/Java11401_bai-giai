@@ -9,7 +9,7 @@ public class DoAn extends Mon {
         // TODO: hoàn thiện
     }
 
-    public DoAn(String ma, String ten, double gia) {
+    public DoAn(String ma, String ten, double giaGoc) {
         // TODO: hoàn thiện
     }
 

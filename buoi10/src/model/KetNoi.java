@@ -35,13 +35,13 @@ public class KetNoi {
     }
 
     private static void themMon(Connection conn, String ma, String ten, String loai,
-                                long gia, String size) throws SQLException {
-        String sql = "INSERT OR REPLACE INTO mon (ma, ten, loai, gia, size) VALUES (?, ?, ?, ?, ?)";
+                                long giaGoc, String size) throws SQLException {
+        String sql = "INSERT OR REPLACE INTO mon (ma, ten, loai, giaGoc, size) VALUES (?, ?, ?, ?, ?)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setString(1, ma);
             ps.setString(2, ten);
             ps.setString(3, loai);
-            ps.setLong(4, gia);
+            ps.setLong(4, giaGoc);
             ps.setString(5, size);
             ps.executeUpdate();
         }
