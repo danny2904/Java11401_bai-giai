@@ -35,13 +35,13 @@ public class KetNoi {
     }
 
     private static void themMon(Connection conn, String ma, String ten, String loai,
-                                long giaGoc, String size) throws SQLException {
-        String sql = "INSERT OR REPLACE INTO mon (ma, ten, loai, giaGoc, size) VALUES (?, ?, ?, ?, ?)";
+                                long gia, String size) throws SQLException {
+        String sql = "INSERT OR REPLACE INTO mon (ma, ten, loai, gia, size) VALUES (?, ?, ?, ?, ?)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setString(1, ma);
             ps.setString(2, ten);
             ps.setString(3, loai);
-            ps.setLong(4, giaGoc);
+            ps.setLong(4, gia);
             ps.setString(5, size);
             ps.executeUpdate();
         }
@@ -60,23 +60,23 @@ public class KetNoi {
         // TODO: hoàn thiện
     }
 
-    private static void themBan(Connection conn, String ma, String khuVuc, int sucChua)
+    private static void themBan(Connection conn, String soBan, String khuVuc, int sucChua)
             throws SQLException {
-        String sql = "INSERT OR REPLACE INTO ban (ma, khuVuc, sucChua, dangPhucVu) VALUES (?, ?, ?, 0)";
+        String sql = "INSERT OR REPLACE INTO ban (soBan, khuVuc, sucChua, dangPhucVu) VALUES (?, ?, ?, 0)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
-            ps.setString(1, ma);
+            ps.setString(1, soBan);
             ps.setString(2, khuVuc);
             ps.setInt(3, sucChua);
             ps.executeUpdate();
         }
     }
 
-    private static void capNhatDangPhucVu(Connection conn, String ma, int dangPhucVu)
+    private static void capNhatDangPhucVu(Connection conn, String soBan, int dangPhucVu)
             throws SQLException {
         try (PreparedStatement ps = conn.prepareStatement(
-                "UPDATE ban SET dangPhucVu = ? WHERE ma = ?")) {
+                "UPDATE ban SET dangPhucVu = ? WHERE soBan = ?")) {
             ps.setInt(1, dangPhucVu);
-            ps.setString(2, ma);
+            ps.setString(2, soBan);
             ps.executeUpdate();
         }
     }
@@ -86,18 +86,17 @@ public class KetNoi {
         // TODO: hoàn thiện
     }
 
-    private static void themPhieu(Connection conn, String ma, String maBan, String maKhach,
-                                  String thoiDiem, double tongTien, String trangThai)
+    private static void themPhieu(Connection conn, String ma, String soBan,
+                                  String thoiDiem, int daThanhToan, double tongTien)
             throws SQLException {
-        String sql = "INSERT OR REPLACE INTO phieu (ma, maBan, maKhach, thoiDiem, tongTien, trang_thai) "
-                + "VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT OR REPLACE INTO phieu (ma, soBan, thoiDiem, daThanhToan, tongTien) "
+                + "VALUES (?, ?, ?, ?, ?)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setString(1, ma);
-            ps.setString(2, maBan);
-            ps.setString(3, maKhach);
-            ps.setString(4, thoiDiem);
+            ps.setString(2, soBan);
+            ps.setString(3, thoiDiem);
+            ps.setInt(4, daThanhToan);
             ps.setDouble(5, tongTien);
-            ps.setString(6, trangThai);
             ps.executeUpdate();
         }
     }

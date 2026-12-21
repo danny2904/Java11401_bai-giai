@@ -17,7 +17,7 @@ public class PhieuGoiMon implements Serializable {
     /** Tỉ lệ giảm giá VIP tính trên tổng tiền phiếu. */
     public static final double TI_LE_GIAM_VIP = 0.10;
 
-    /** Thuế giá trị giaGoc tăng tính trên tiền sau giảm giá. */
+    /** Thuế giá trị gia tăng tính trên tiền sau giảm giá. */
     public static final double THUE_VAT = 0.08;
 
     private String ma;
