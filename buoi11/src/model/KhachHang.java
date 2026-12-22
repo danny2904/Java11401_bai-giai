@@ -1,12 +1,10 @@
 package model;
 
-import java.io.Serializable;
-
 /**
  * Buổi 8 — lớp trừu tượng của khách hàng: mã, tên, số điện thoại, điểm.
  * giamGia() trừu tượng để KhachThuong (0%) và KhachVIP (10%) tự khai triển.
  */
-public abstract class KhachHang implements Serializable {
+public abstract class KhachHang {
 
     private String ma;
     private String ten;

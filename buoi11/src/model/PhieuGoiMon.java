@@ -1,6 +1,5 @@
 package model;
 
-import java.io.Serializable;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -11,8 +10,7 @@ import java.util.List;
  * themDong chặn số lượng không dương bằng IllegalArgumentException;
  * thanhToan() trừ giảm giá của khách (giamGia() đa hình) rồi cộng VAT.
  */
-public class PhieuGoiMon implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class PhieuGoiMon {
 
     /** Tỉ lệ giảm giá VIP tính trên tổng tiền phiếu. */
     public static final double TI_LE_GIAM_VIP = 0.10;

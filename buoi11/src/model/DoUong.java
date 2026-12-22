@@ -1,12 +1,9 @@
 package model;
 
-import java.io.Serializable;
-
 /**
  * Buổi 4–5 — lớp con của Mon cho đồ uống: có size S/M/L, hệ số 1,0 / 1,2 / 1,5.
  */
 public class DoUong extends Mon {
-    private static final long serialVersionUID = 1L;
 
     private String size;
 

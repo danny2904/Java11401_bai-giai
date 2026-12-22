@@ -1,12 +1,9 @@
 package model;
 
-import java.io.Serializable;
-
 /**
  * Buổi 9–10 — bàn của quán ăn: số bàn, khu vực (trong nhà / sân vườn), sức chứa, đang phục vụ.
  */
-public class Ban implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class Ban {
 
     private String soBan;
     private String khuVuc;

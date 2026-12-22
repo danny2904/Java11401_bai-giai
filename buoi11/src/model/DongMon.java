@@ -1,13 +1,10 @@
 package model;
 
-import java.io.Serializable;
-
 /**
  * Buổi 8, 10 — một dòng trong phiếu gọi món.
  * donGia chép vào dòng lúc gọi món nên sửa giá thực đơn sau không làm sai phiếu cũ.
  */
-public class DongMon implements Serializable {
-    private static final long serialVersionUID = 1L;
+public class DongMon {
 
     private String maMon;
     private String tenMon;

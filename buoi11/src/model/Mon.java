@@ -1,6 +1,5 @@
 package model;
 
-import java.io.Serializable;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
 
@@ -9,7 +8,7 @@ import java.util.ArrayList;
  * Thuộc tính private + getter/setter, hai constructor, toString() một dòng ba cột;
  * tinhGia() trừu tượng để DoAn giữ giá gốc còn DoUong nhân hệ số size.
  */
-public abstract class Mon implements Comparable<Mon>, Serializable {
+public abstract class Mon implements Comparable<Mon> {
 
     /** Định dạng tiền dùng chung: 45000 -> 45.000. */
     public static final DecimalFormat TIEN = new DecimalFormat("#,###");
