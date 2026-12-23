@@ -10,8 +10,8 @@ import java.util.List;
  */
 public class KhoDongMon {
 
-    /** Ghi một dòng món vào bảng dongmon. */
-    public void luuDong(Connection conn, DongMon d) throws SQLException {
+    /** Ghi một dòng món vào bảng dongmon (mã dòng = maPhieu + "-" + maMon). */
+    public void luuDong(Connection conn, String maPhieu, DongMon d) throws SQLException {
         // TODO: hoàn thiện
     }
 
