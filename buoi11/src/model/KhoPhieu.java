@@ -5,10 +5,10 @@ import java.sql.SQLException;
 import java.util.List;
 
 /**
- * Buổi 11 — lớp kho của bảng dongmon: lưu dòng món, thêm cả phiếu trong một transaction,
+ * Buổi 11 — lớp kho của bảng dongmon và bảng phieu: lưu dòng món, thêm cả phiếu trong một transaction,
  * báo cáo doanh thu theo khoảng ngày bằng JOIN + GROUP BY.
  */
-public class KhoDongMon {
+public class KhoPhieu {
 
     /** Ghi một dòng món vào bảng dongmon (mã dòng = maPhieu + "-" + maMon). */
     public void luuDong(Connection conn, String maPhieu, DongMon d) throws SQLException {
